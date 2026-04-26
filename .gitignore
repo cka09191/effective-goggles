@@ -1,4 +1,3 @@
-VoteAnalyze/local/**
 math_models.py
 user.py
 voting.py
